@@ -1,0 +1,54 @@
+{
+  "id": 3186394,
+  "title": "ویلا جنگلی جکوزی دار در رامسر - کلیج کوه",
+  "city": {
+    "id": 303,
+    "name": "رامسر",
+    "url": "/s/ramsar"
+  },
+  "province": {
+    "id": "p26",
+    "name": "مازندران",
+    "url": "/s/mazandaran"
+  },
+  "types": [
+    "cottage",
+    "villa"
+  ],
+  "floor_area": 115,
+  "bedrooms": 2,
+  "guest_number": 2,
+  "max_guest_number": 4,
+  "stays_min": 1,
+  "stays_max": null,
+  "entrance_time_min": 14,
+  "entrance_time_max": 22,
+  "leaving_time": 12,
+  "features": [
+    {
+      "name": "essentials"
+    },
+    {
+      "name": "wifi"
+    },
+    {
+      "name": "electricity"
+    }
+  ],
+  "rules": [
+    "foreign_guest",
+    "pet",
+    "smoke"
+  ],
+  "cancellation_policy": "hard",
+  "min_price": 4990000,
+  "extra_price": 1000000,
+  "is_instant": true,
+  "ratings": {
+    "total": 4.9,
+    "count": 165,
+    "cleanliness": 4.9,
+    "accuracy": 4.9,
+    "location": 4.9
+  }
+}

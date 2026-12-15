@@ -1,0 +1,52 @@
+{
+  "rooms": {
+    "pagination": {
+      "total": 1722,
+      "count": 18,
+      "page": 1,
+      "per_page": 18
+    },
+    "items": [
+      {
+        "id": 3186394,
+        "title": "ویلا جنگلی جکوزی دار در رامسر - کلیج کوه",
+        "city_name": "رامسر",
+        "province_name": "مازندران",
+        "bedrooms": 2,
+        "floor_area": 115,
+        "max_guest_number": 4,
+        "price_after_discount": 4990000,
+        "price": 4990000,
+        "min_price": 4990000,
+        "properties": [
+          "is_scenic",
+          "is_plus",
+          "is_instant"
+        ],
+        "rating": {
+          "total": 4.9,
+          "count": 165
+        }
+      },
+      {
+        "id": 3179456,
+        "title": "خانه ویلایی در رامسر - طبقه دوم",
+        "city_name": "رامسر",
+        "province_name": "مازندران",
+        "bedrooms": 2,
+        "floor_area": 115,
+        "max_guest_number": 5,
+        "price_after_discount": 2000000,
+        "price": 2000000,
+        "min_price": 2000000,
+        "properties": [
+          "is_plus"
+        ],
+        "rating": {
+          "total": 4.8,
+          "count": 99
+        }
+      }
+    ]
+  }
+}

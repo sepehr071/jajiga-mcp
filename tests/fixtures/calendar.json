@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 3186394,
+    "units_count": 1,
+    "stays_min": 1,
+    "stays_max": null,
+    "today_discount": 10,
+    "tomorrow_discount": 0,
+    "enable_today_discount": true,
+    "enable_tomorrow_discount": false
+  },
+  "nights": [
+    {
+      "date": "2026-12-14",
+      "price": 4900000,
+      "is_instant": true,
+      "is_unavailable": true
+    },
+    {
+      "date": "2026-12-15",
+      "price": 4900000,
+      "is_instant": true,
+      "is_unavailable": true,
+      "stays_min": 2
+    },
+    {
+      "date": "2026-12-16",
+      "price": 5900000,
+      "is_instant": true,
+      "is_weekend": true,
+      "stays_min": 2
+    },
+    {
+      "date": "2026-12-17",
+      "price": 5900000,
+      "is_instant": true,
+      "is_weekend": true,
+      "stays_min": 2
+    }
+  ]
+}

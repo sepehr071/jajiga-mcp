@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "id": "303",
+      "label": "رامسر",
+      "sub_label": "مازندران",
+      "type": "city",
+      "url": "/s/ramsar",
+      "rooms_count": 1795
+    },
+    {
+      "id": "d143",
+      "label": "جنگل دالخانی",
+      "sub_label": "رامسر",
+      "type": "district",
+      "url": "/s/dalkhani",
+      "rooms_count": 107
+    }
+  ]
+}
